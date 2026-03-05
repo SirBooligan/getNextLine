@@ -1,0 +1,6 @@
+Laptop - 5 units
+Monitor - 12 units
+Keyboard - 20 units
+Mouse - 15 units
+PSU - 23 units
+GPU - 6 units

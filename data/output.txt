@@ -1,0 +1,6 @@
+Output line 1: initialized
+Output line 2: processed row 1
+Output line 3: processed row 2
+Output line 4: processed row 3
+Output line 5: processed row 4
+Output line 6: completed

@@ -1,0 +1,6 @@
+Alice - Manager
+Bob - Developer
+Charlie - Designer
+Diana - QA
+Sandra - HR
+Greg - Agent

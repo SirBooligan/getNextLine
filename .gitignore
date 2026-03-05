@@ -1,0 +1,9 @@
+*.pdf
+*.docx
+*.swp
+*.out
+*.o
+*.a
+test/
+test.c
+test

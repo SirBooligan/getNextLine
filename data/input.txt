@@ -1,0 +1,6 @@
+Enter command: ls
+Enter command: cd projects
+Enter command: cat readme.md
+Enter command: mkdir test
+Enter command: rm oldfile.txt
+Enter command: echo "Hello World"
